@@ -1,0 +1,8 @@
+[
+{
+  "directory": "/home/nethum/code/projects/license_plate_detector/build",
+  "command": "/usr/bin/g++ -isystem /usr/include/opencv4 -g -std=gnu++17 -o CMakeFiles/license_plate_detector.dir/proj.cpp.o -c /home/nethum/code/projects/license_plate_detector/proj.cpp",
+  "file": "/home/nethum/code/projects/license_plate_detector/proj.cpp",
+  "output": "CMakeFiles/license_plate_detector.dir/proj.cpp.o"
+}
+]
